@@ -6,7 +6,7 @@ Electronics engineer researching **energy-efficient neuromorphic hardware**: how
 
 ### Current research
 
-**Low-Precision Spiking Neuron Hardware on FPGA** (2024 – present)
+**[Energy-efficient-fpga-snn](https://github.com/UMARWAJEEHA/Energy-efficient-fpga-snn): Low-Precision Spiking Neuron Hardware on FPGA** (2024 – present)
 - Floating-point, 8-bit and 6-bit fixed-point Leaky Integrate-and-Fire (LIF) neuron models in Python, compared against a floating-point baseline
 - Bit-accurate Python reference model with matching SystemVerilog hardware for a time-multiplexed neuron layer
 - Bit-for-bit verification with cocotb, run automatically through GitHub Actions
